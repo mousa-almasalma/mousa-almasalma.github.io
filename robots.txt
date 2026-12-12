@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mousa-almasalma.github.io/alab-zaman/sitemap.xml
